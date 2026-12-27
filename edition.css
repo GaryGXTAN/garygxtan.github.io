@@ -40,6 +40,8 @@ h1 em{font:italic .89em Reading,Georgia,serif;color:#245375;letter-spacing:-.05e
 .year{font:400 22px/1.4 Reading,Georgia,serif}
 .prose{line-height:1.65}.prose h2{margin:0 0 12px;font-size:32px}
 footer{background:#132e40}
+.contact-office p{max-width:45ch;font-size:1.25rem}
+.contact-office address{font-style:normal;font-size:1rem;color:#d6e3f4;line-height:1.55;margin-top:12px}
 #explorer{background:#f5f5f0;padding:53px 0 50px;border-block:1px solid #d1d8d6;color:#193344;font:400 16px/1.47 DM,Arial,sans-serif;font-variant-numeric:tabular-nums;--sub:#526371}
 #explorer *{box-sizing:border-box}
 #explorer h4,#explorer h5{margin:0;color:var(--forest)}
