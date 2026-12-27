@@ -65,4 +65,4 @@ all('[data-cite]').forEach(b=>b.addEventListener('click',async()=>{
   }
 }));
 
-one('#credits').addEventListener('click',()=>one('#attribution').showModal());
+

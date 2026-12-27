@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guoxiong (Gary) Tan | Tourism &amp; Recreation Research at Penn State</title>
 <meta name="description" content="Guoxiong (Gary) Tan is a dual-title Ph.D. candidate at Penn State studying park visitation, resident–tourist relations and the use of AI in tourism research.">
+<link rel="canonical" href="https://garyxtan.com/">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#183f6b">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" as="image" type="image/webp" href="assets/thermal-pool.webp">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/newsreader.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/sourcesans.woff2">
-<link rel="stylesheet" href="style.css?v=thermal-pool">
-<link rel="stylesheet" href="study.css">
-<script defer src="site.js"></script>
-<script defer src="months.js"></script>
-<script defer src="study.js"></script>
+<link rel="preload" as="font" href="assets/book0.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="assets/book3.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=jenny-lake">
+<link rel="stylesheet" href="edition.css"><link rel="stylesheet" href="flow.css">
+<script defer src="site.js?v=jenny-lake"></script>
+
+<script defer src="jackson.js"></script><script defer src="valley.js"></script><script defer src="samples.js"></script><script defer src="field.js"></script><script defer src="lake.js"></script><script defer src="lake-model.js"></script><script defer src="flow.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Guoxiong Tan","alternateName":"Gary Tan","jobTitle":"Ph.D. Candidate","affiliation":{"@type":"CollegeOrUniversity","name":"The Pennsylvania State University"},"sameAs":["https://orcid.org/0009-0009-9745-5901"],"knowsAbout":["Tourism","Parks and recreation","Social data analytics"]}
 </script>
@@ -34,7 +35,7 @@
 <nav id="links" aria-label="Primary">
 <a href="#about" aria-current="location">About</a>
 <a href="#research">Research</a>
-<a href="#study">Interactive study</a>
+<a href="#explorer">Research Explorer</a>
 <a href="#publications">Publications</a>
 
 </nav>
@@ -46,9 +47,10 @@
   <div class="wrap bio">
    <div class="intro">
     <h1 id="name">Guoxiong <em>(Gary)</em> Tan</h1>
-    <p class="affiliation">Dual-Title Ph.D. Candidate at Penn&nbsp;State</p>
-    <p class="introtext">I study how residents and visitors share public spaces, from city streets to park trails. I also examine what AI captures and misses in their accounts of tourism.</p>
-    <p class="degree">Recreation, Park, and Tourism Management <span>&amp;</span> Social Data Analytics</p>
+    <p class="affiliation">Ph.D. Candidate at Penn&nbsp;State</p>
+    <p class="introtext">From city streets to park trails, I study how encounters between residents and visitors shape their views of one another and of tourism.</p>
+    <p class="methods-intro">I combine fieldwork with large-scale mobility data to map how people share public spaces. I use natural language processing and deep learning to study what residents and visitors value, what frustrates them, and when those feelings coexist.</p>
+    <p class="degree">Dual title in Recreation, Park, and Tourism Management <span>&amp;</span> Social Data Analytics</p>
     <div class="quick">
      <a href="mailto:gkt5146@psu.edu"><svg aria-hidden="true"><use href="#mail"/></svg>Email me</a>
      <a target="_blank" rel="noopener" href="https://orcid.org/0009-0009-9745-5901"><svg aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
@@ -66,7 +68,7 @@
        <img src="assets/pond.webp" width="1300" height="734" alt="">
        <span class="story-title">Park visitation &amp; mobility</span>
      </button>
-     <p>When do mobile location data and park counters tell the same story about visitation?</p>
+     <p>When do mobility data and park counters agree on visitor numbers?</p>
      <button class="more" data-story="parks" aria-label="Read about park visitation and mobility" aria-haspopup="dialog">Explore the study</button>
     </article>
     <article>
@@ -74,106 +76,139 @@
        <img src="assets/city-beach.webp" width="1330" height="725" alt="">
        <span class="story-title">Tourism &amp; communities</span>
      </button>
-     <p>Can tourism be in balance when residents and visitors disagree?</p>
-     <a class="more" href="#study">Try the puzzle</a>
+     <p>How do encounters shape what residents and visitors think of each other?</p>
+     <a class="more" href="#explorer">Explore Jackson Hole</a>
     </article>
     <article>
      <button class="story" type="button" data-story="ai" aria-haspopup="dialog">
        <img src="assets/glass-brain.webp" width="1320" height="737" alt="">
-       <span class="story-title">AI &amp; qualitative research</span>
+       <span class="story-title">AI in tourism research</span>
      </button>
-     <p>What happens to the meaning of an interview when researchers use AI to interpret it?</p>
-     <button class="more" data-story="ai" aria-label="Read about AI and qualitative research" aria-haspopup="dialog">Explore the research</button>
+     <p>Can AI learn tourism concepts and preserve meaning in interviews?</p>
+     <button class="more" data-story="ai" aria-label="Read about AI in tourism research" aria-haspopup="dialog">Explore the research</button>
     </article>
   </div>
 </section>
-<section id="study" aria-label="Interactive Hong Kong study">
-<div class="wrap studybox">
-<div class="studyhead"><span class="kicker">Interactive study <span> / </span> Hong Kong</span>
-<div class="mode" role="group" aria-label="Choose a view">
-<button type="button" data-mode="puzzle" aria-pressed="true">The puzzle</button>
-<button type="button" data-mode="mixed" aria-pressed="false">Ambivalence</button>
-<button type="button" data-mode="series" aria-pressed="false">96 months</button>
+<section id="explorer" aria-labelledby="gx-title"><div class="wrap">
+<div class="gx-meta"><h2 id="gx-title">Research Explorer</h2><span>Jackson, Wyoming &nbsp; / &nbsp; Grand Teton</span></div>
+<div class="flow-nav" role="group" aria-label="Research Explorer views">
+<button id="toFlow" aria-pressed="true">Jenny Lake simulation</button>
+<button id="toData" aria-pressed="false">Jackson observations</button></div>
+<div id="flow">
+<h3 class="gx-question">What if the Jenny Lake shuttle stops?</h3>
+<p class="gx-deck">Trail counts rose during a four-day closure in September 2025. Where might visitors go if the boats stop again?</p>
+<div class="sim-stage">
+<div class="sim-left">
+<div class="sim-stamp"><div class="map-view" role="group" aria-label="What map labels show"><button id="mapNow" aria-pressed="true">Visitor count</button><button id="mapDiff" aria-pressed="false">Change vs. normal</button></div><span><span class="sim-day">Simulated day &nbsp; / &nbsp; </span><b id="clock">10:40 am</b></span></div>
+<div id="simMap" role="group" aria-label="Animated Jenny Lake map. Select a location to inspect it.">
+<svg id="land" viewBox="0 0 860 620" aria-hidden="true"></svg>
+<canvas id="fleets" width="1720" height="1240" aria-hidden="true"></canvas>
+<div id="locationPins"></div>
+</div>
+<div class="sim-key"><span><i></i>Visitors</span><span><i></i>Rerouted</span><span><i></i>Residents</span>
+<span class="boat-key"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 2L15 2L21 7L15 12L1 12Z" fill="#174e72"/><path d="M5 5H13V9H5Z" fill="white"/></svg>Shuttle</span></div>
+<div class="sim-time">
+<button id="simRun" aria-label="Pause animation"></button>
+<div class="trackbox"><input type="range" id="simTime" aria-label="Time of simulated day" min="0" max="780" step="1" value="280"><div class="hours"><span>6 am</span><span>9 am</span><span>Noon</span><span>3 pm</span><span>7 pm</span></div></div>
+<button id="simSpeed" aria-label="Change playback speed">1×</button>
+</div>
+<div class="sim-note" id="pinKey">Visitor counts update every five minutes.</div>
+</div>
+<div class="sim-right">
+<div class="sim-head"><h4>Shuttle service</h4><button id="simReset">Reset</button></div>
+<div class="routeswitch" role="group" aria-label="Share of planned boat users served">
+<button aria-pressed="false" data-service="100">Normal</button><button aria-pressed="true" data-service="50">Half served</button><button aria-pressed="false" data-service="0">Closed</button></div>
+<div class="sim-tune">
+<div class="sim-sub"><h5 id="simGroup">Displaced riders</h5><span id="nMove"></span></div>
+<div class="knobs">
+<label>Hike to Hidden Falls <output id="walkOut" for="simWalk"></output>
+<input type="range" id="simWalk" min="0" max="100" step="5" value="65"></label>
+<label>Stay on the east shore <output id="eastOut" for="simEast"></output>
+<input type="range" id="simEast" min="0" max="100" step="5" value="25"></label>
+</div>
+<div id="dist" class="sim-note"></div>
+</div>
+<div class="sim-locals"><label for="resTime">Residents’ arrivals</label>
+<select id="resTime"><option value="0">Early morning</option><option value="135" selected>Midmorning</option><option value="330">Afternoon</option></select></div>
+<div class="sim-summary">
+<div class="sim-measures" role="group" aria-label="Map and comparison measure"><button id="seeLoad" aria-pressed="true">Crowding</button><button id="seeMix" aria-pressed="false">Encounters</button></div>
+<p class="sim-note" id="whatCount"></p>
+<div class="sim-col"><span>Full day</span><span>Normal</span><span>Scenario</span><span>Change</span></div>
+<div id="siteTable"></div>
+</div>
 </div></div>
-<div id="sign-pane">
-<section id="timeline" aria-label="Monthly balance intensity" hidden>
-<div class="linehead"><h2>Eight years of changing views</h2><div class="timebuttons"><button id="prev" aria-label="Previous month">Prev</button><select aria-label="Study month" id="month"></select><button id="next" aria-label="Next month">Next</button></div></div>
-<p>In 87 of 96 months, two negative views and one positive view formed a balanced triangle. Pick a month to explore why.</p>
-<div class="chartframe"><div class="yscale" aria-hidden="true"><span>+0.4</span><span>+0.2</span><span>0</span><span>−0.1</span></div><div id="chart"><svg id="history" viewBox="0 0 960 124" preserveAspectRatio="none" aria-hidden="true"></svg></div>
-<div id="years" aria-hidden="true"></div></div>
-<div class="timefoot"><p class="legend"><span class="pos">+ Balanced</span><span class="neg">− Imbalanced</span></p><div class="jump"><span>Compare</span><button data-i="27">Nov 2019</button><button data-i="68">Apr 2023</button><button data-i="69">May 2023</button></div></div>
-</section>
-<div class="split">
-<div class="copy" id="play">
-<p class="period" id="setting">November 2019</p>
-<h2>Can disagreement be balanced?</h2>
-<p id="situation">Hong Kong residents’ posts leaned negative about both mainland Chinese tourists and tourism development. Tourists’ posts about development leaned positive.</p>
-<div id="quiz">
-<p class="query">How would balance theory classify these three views?</p>
-<div class="answers"><button data-guess="1">Balanced</button><button data-guess="-1">Imbalanced</button></div>
+<div class="sim-detail"><div><div class="sim-sub"><h4 id="spotName">Southwest Loop</h4><span id="spotMetric"></span></div><p id="takeaway" aria-live="polite"></p></div>
+<div class="spot-graph"><div class="sim-key"><span>Normal</span><span>Scenario</span><small id="spotTime"></small></div><div id="spark"></div></div></div>
+<div class="sim-source">
+<p><b>Simulation.</b> Travel patterns come from 606 GPS tracks. All people, arrival times and responses to closure are simulated.</p>
+<div><button id="toStudy">View GPS and trail counts ↗</button></div></div>
+<details class="sim-method"><summary>Model and sources</summary>
+<div class="gx-source"><div><h5>Park study</h5>
+<p>The <a href="https://www.nps.gov/grte/learn/upload/2025_Jenny-Lake-Report-Final_508_2026-0618-2.pdf#page=18" target="_blank" rel="noopener">NPS study, Table 2</a> groups 606 tracks by travel mode. We simulate 102 one-way riders, 166 round-trip riders, 152 hikers and 186 visitors who stay in the developed area. The sample spans 20 days.</p>
+<p>The <a href="https://www.nps.gov/grte/learn/upload/2025_Jenny-Lake-Report-Final_508_2026-0618-2.pdf#page=48" target="_blank" rel="noopener">trail counter summary</a> shows heavier use during the closure. It does not track individual detours.</p></div>
+<div><h5>Shuttle service</h5>
+<p>Reduced service displaces 134 riders. A closure displaces all 268. Set the shares who hike to Hidden Falls or stay on the east shore. The rest skip the trip.</p>
+<p>Departures run every 12 minutes with a ten-minute crossing. Routes and walking speeds are simplified. The model omits queues and boat capacity.</p></div>
+<div><h5>Crowding and encounters</h5>
+<p>Every five minutes, the model counts visitors in each zone. The highest count indicates peak use. It cannot tell us how crowded the trail felt.</p>
+<p>Twenty-four simulated residents follow four fixed routes. We count each visitor within 50 m of a resident once per zone per day. The chart shows proximity at each check. Actual interactions remain unknown.</p></div></div>
+<p class="sim-note">Routes simplified from <a href="https://services7.arcgis.com/rDhyTkD0Y6kUgvyZ/ArcGIS/rest/services/GTNP_TrailOfficial/FeatureServer/8">NPS trail centerlines</a> with schematic dock links, crossing and east-shore circuit. Shoreline from <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html">Census TIGER/Line</a>. Elevation from <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen, USGS</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">attribution</a>. See <a href="https://jennylakeboating.com/boat-trips/shuttle-service/">shuttle information</a> for operating details.</p>
+</details>
 </div>
-<div id="result" hidden>
-<p class="outcome" id="explain" role="status"></p>
-<p>Try changing a sign in the triangle. Can you make all three views positive and keep the triangle balanced?</p>
-<div class="jump"><button id="reset">Start over</button><button data-continue="mixed">Try the ambivalence puzzle</button></div>
+
+<div id="observations" hidden><h3 class="gx-question">When might residents and visitors meet?</h3>
+<p class="gx-deck">Grand Teton had more visits in July 2025, yet Jackson and other U.S. bookings overlapped more often in August. Which campgrounds followed that pattern?</p>
+<div class="gx-toolbar">
+<div class="gx-when"><button id="back-mo" aria-label="Previous month">←</button><select id="period" aria-label="Month"></select><button id="next-mo" aria-label="Next month">→</button></div>
+<label>Booking area <select id="area"></select></label>
+<label>Local origin <select id="scope"><option value="0">Jackson ZIPs</option><option value="2">Within 50 km</option><option value="1">Within 100 km</option></select></label>
+<button id="clear">Reset</button></div>
+<div class="gx-main">
+<div class="atlas">
+<div class="map-metric" role="group" aria-label="Map measure"><button id="byStarts" aria-pressed="true">Booking starts</button><button id="byNights" aria-pressed="false">Shared nights</button><button id="mapToFlow">Simulate a closure ↗</button></div>
+<div id="map" aria-label="Select a booking area on the map"></div>
+<div class="map-foot"><div><b id="mapArea"></b><span id="mapCaption"></span></div><button id="mapAll">All areas ↗</button></div>
 </div>
-</div>
-<div class="copy" id="monthstory" hidden>
-<p class="period" id="when"></p>
-<h3 id="balanceTitle"></h3>
-<p id="storytext"></p>
-<div class="readings" id="readings" aria-live="polite"></div>
-</div>
-<div class="diagram">
-<div id="network" role="group" aria-label="Triangle of three directional evaluations">
-<svg viewBox="0 0 466 287" aria-hidden="true" class="net">
-<defs>
-<marker id="toGood" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#086e74"/></marker>
-<marker id="toBad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#b34b25"/></marker>
-</defs>
-<path class="water" d="M9 218Q109 214 182 219T325 218T457 218M12 223Q110 219 167 224T337 223T454 223M98 232Q205 228 256 232T374 232"/>
-<g class="buildings">
-<path d="M111 215V186H124V215M125 215V172H140V215M143 216V197H157V216M159 216V182H167V174H177V182H183V217M185 217V189H194V218M199 218L202 153L214 142L218 218M201 161L216 187L200 210M203 154L216 169L201 192M210 144V131M214 142V128M220 218V170H234V218M224 170V160H231V170M239 218V181H247V218M253 219V154Q262 144 273 154V219M256 155V216M269 155V216M279 219V176H286V168H295V176H300V219M304 218V198H318V218M327 218V187H342V218M344 218V179H351V218"/>
-<path d="M118 193V211M133 175V211M173 186V211M226 177V215M262 151V216M310 202V213M290 179V213"/>
-</g>
-<g class="relations" stroke-width="3.2" stroke-linecap="round"><path id="edge0" d="M117 45H349"/><path id="edge1" d="M88 102L203 231"/><path id="edge2" d="M378 102L263 231"/></g>
-<g class="node"><circle cx="69" cy="43" r="30"/><circle cx="397" cy="43" r="30"/><circle cx="233" cy="235" r="29"/></g>
-<g class="drawing">
-<path d="M53 41L69 28L85 41M57 40V56H81V40M66 56V46H72V56M76 33V30H79V36"/>
-<rect x="385" y="35" width="24" height="20" rx="3"/><path d="M393 35V30H401V35M391 36V54M403 36V54M390 55V57M404 55V57"/>
-<path d="M219 246V230H228V245M228 245V220H238V245M238 245V226H246V245M216 246H250M232 225H234M232 230H234M232 235H234M232 240H234M242 232V233M242 237V238M223 235V236M223 240V241"/>
-</g>
-<g class="nodelabel"><text x="69" y="94">Residents</text><text x="397" y="94">Tourists</text><text x="233" y="284">Tourism development</text></g>
-</svg>
-<button class="sign" id="sign0" disabled>−</button><button class="sign" id="sign1" disabled>−</button><button class="sign" id="sign2" disabled>+</button>
-</div>
-<div class="statusline" id="equation">Each line runs from the group speaking to the group or topic it describes.</div>
-</div></div></div>
-<div id="mix-pane" hidden>
-<div class="mixcontent">
-<div class="copy">
-<p class="period">A thought experiment · Fictional posts</p>
-<h2>Same sentiment, different conversations</h2>
-<p>Two sets of 20 posts describe residents’ views of tourists. Each has four more negative than positive posts.</p>
-<p class="query" id="mixq">Where do praise and criticism coexist more strongly?</p>
-<div id="mixanswer" role="status"></div>
-<div class="jump" id="mixnext" hidden><button id="mixreset">Try again</button><button data-continue="series">See the Hong Kong data</button></div>
-</div>
-<div class="samples">
-<div class="legend"><span class="pos">+ Positive</span><span class="neutral">• Neutral</span><span class="neg">− Negative</span></div>
-<div id="piles"></div>
-<div id="rebalance" hidden>
-<p>Replace two neutral posts in A with one positive and one negative. What changes?</p>
-<div class="answers"><button id="swap">Swap a pair</button><button id="undo">Undo swap</button></div>
-</div></div></div></div>
-<div class="method"><details><summary>How the study measures these patterns</summary>
-<p>Each month, we counted positive (P), neutral (U) and negative (N) posts for each of the three relationships. T is their total. Sentiment S = (P − N) / T measures direction. Ambivalence A = (P + N − 2|P − N|) / T measures the coexistence of opposing views in the posts. The data cannot tell us whether any one person held both views.</p>
-<p>Positive S indicates goodwill and negative S indicates discontent. A positive A means the mix is substantial. At A ≤ 0, one side predominates. At S = 0 we leave the direction unclassified. In the 96 months with all three relationships, no S was zero.</p>
-<p>Balance intensity is the product of all three sentiment scores. Its sign indicates formal balance (+) or imbalance (−). Its magnitude measures how strongly the pattern holds. A balanced pattern can include two negative relationships.</p>
-<p>The Tourism Stakeholder Disposition Framework (TSDF) tracks evaluations over time. The timeline draws on the monthly data behind Figures 4 and 6 of Tan and Hsu (2027). Each post has equal weight. It covers August 2017 through July 2025. The opening puzzle starts with an observed month. Edits to the triangle and both sets of 20 posts are hypothetical.</p></details>
-<a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.tourman.2026.105577">Tan &amp; Hsu · <cite>Tourism Management</cite> (2027)</a>
-</div>
+<div class="analysis">
+<div class="analysis-head"><h4>Town and park</h4><span id="dateStamp"></span></div>
+<div id="timeChart"></div><div class="chartGuide">Oct 2024 – Sep 2025 &nbsp; · &nbsp; Each row starts at zero on its own scale.</div>
+<div class="gx-origin"><div id="originStats"></div><div id="origins"></div></div>
+<div id="changeNote" hidden></div><div class="result" aria-live="polite" id="finding"></div>
+</div></div>
+<div class="gx-weather"><span id="historical"></span><span id="forecast"></span></div>
+<details class="gx-field" id="jl">
+<summary>Jenny Lake &nbsp; / &nbsp; Trail counts and GPS tracks</summary>
+<div class="field-inner">
+<div><h4>Where do routes overlap?</h4><p id="bridge"></p>
+<p>Compare Jenny Lake GPS tracks by travel mode.</p>
+<select id="mode" aria-label="GPS group"><option value="2">Hiking</option><option value="0">One-way boat</option><option value="1">Round-trip boat</option><option value="3">Developed area only</option></select>
+<p class="survey-note" id="tracknote"></p></div>
+<div><h5>Share of tracks reaching each place</h5><div class="key"><span><i style="background:#ac4823"></i>Selected group</span><span><i style="background:#637e90"></i>All 606 tracks</span></div><div id="zones"></div><p class="survey-note">A track can cross several zones. Overlap alone cannot confirm contact.</p></div>
+<div><h5>Southwest Loop trail counter</h5><div id="annual"></div><p class="survey-note">June–September crossings. One visitor may pass the counter several times.</p>
+<p class="survey-note"><a href="https://www.nps.gov/grte/learn/upload/2025_Jenny-Lake-Report-Final_508_2026-0618-2.pdf#page=18">NPS visitor study, Tables 2 and 10 ↗</a></p></div>
+</div></details>
+<section class="gx-lower" aria-labelledby="gx-community">
+<div class="gx-community-head"><h4 id="gx-community">How much tourism do residents want?</h4><p id="seasonNote"></p></div>
+<p id="seasonLink" aria-live="polite"></p>
+<div class="gx-opinions">
+<div><div class="survey-head"><h5>Seasonal preferences</h5><span>Residents · 2025</span></div><div id="preferences"></div><p class="survey-note">One survey covered all seasons. Shares are rounded.</p></div>
+<div><div class="survey-head"><h5>Direction and ambivalence</h5><span>Derived</span></div><div id="quadrant"></div><p id="scoreNote" class="survey-note"></p></div>
+<div><div class="survey-head"><h5>Residents and visitors</h5></div><select aria-label="Compare an issue" id="issue"><option>Local welcome</option><option>Traffic</option><option>Parking in town</option><option>Trailhead parking</option><option>Wildlife</option></select><div id="voices"></div></div>
 </div></section>
+<details class="gx-notes"><summary>Sources and methods</summary>
+<div class="gx-source">
+<div><h5>What the map measures</h5><p><a href="https://ridb.recreation.gov/download">Recreation.gov</a> recorded 97,855 overnight reservation starts in FY 2025, including the adjacent parkway. We group nine facilities into six areas and measure overlap within each facility. Open circles indicate no starts or eligible nights.</p>
+<p>We matched 72,456 bookings by U.S. ZIP code using <a href="https://download.geonames.org/export/zip/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Jackson covers ZIPs 83001 and 83002. Distances run from ZIP centroids to facilities. A ZIP code cannot confirm residency.</p>
+<p>An eligible night has at least one matched booking at a facility. A shared night has both origin groups. We exclude checkout nights, stays of zero or fewer nights, and dates outside FY 2025. Earlier bookings and unmatched ZIPs can affect coverage.</p>
+<p>Map drawn from <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html">Census TIGER/Line 2025</a> and <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen terrain</a>. US 3DEP and global GMTED2010 and SRTM elevation data courtesy of USGS. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain credits</a>.</p></div>
+<div><h5>Monthly counts</h5><p>Gaps indicate no eligible nights. The <a href="https://irma.nps.gov/DataStore/Reference/Profile/2317666">National Park Service</a> reports recreation visits for GRTE. <a href="https://www.jacksonholeairport.com/airport-board/activity-reports/">Jackson Hole Airport</a> counts deplaning passengers. The <a href="https://tetonwyo.org/AgendaCenter/ViewFile/Agenda/_01222026-2851#page=26">START board report</a> counts Town Shuttle rides only. These counts cover different populations and cannot be summed.</p>
+<p>Historical daily highs come from <a href="https://www.ncei.noaa.gov/data/daily-summaries/access/USC00484910.csv">NOAA’s Jackson station</a>. Means use available days. The <a href="https://www.weather.gov/documentation/services-web-api">National Weather Service</a> provides current forecasts.</p>
+<p>Jenny Lake data come from <a href="https://www.nps.gov/grte/learn/upload/2025_Jenny-Lake-Report-Final_508_2026-0618-2.pdf#page=48">NPS Tables 2 and 10</a>. The 606 tracks cover 20 sampling days in June–August 2025. They cannot be linked to individual bookings.</p><h5>Related research</h5><p><a href="https://doi.org/10.18666/JPRA-2026-13668">Park visitation in Pennsylvania ↗</a></p><p><a href="https://doi.org/10.1016/j.tourman.2026.105577">Triadic balance in Hong Kong ↗</a></p></div>
+<div><h5>County surveys</h5><p>The <a href="https://industry.visitjacksonhole.com/wp-content/uploads/2025/07/Teton-County-Resident-Survey-1.pdf#page=15">2025 Teton County resident report</a> covers 658 respondents. We group responses in Table 6 as less, same or more tourism. We use the table where the winter and spring summaries differ. Fall combines October–November 2024 with September 2025.</p>
+<p>We adapt <a href="https://doi.org/10.1016/j.tourman.2026.105577">Tan &amp; Hsu</a> to group preferences for tourism growth. With normalized shares for more (M) and less (L), direction is M − L and ambivalence is M + L − 2|M − L|. Neither measures feelings toward individual visitors.</p>
+<p>The resident survey (Tables 7 and 10) and <a href="https://industry.visitjacksonhole.com/wp-content/uploads/2024/11/Teton-County-Visitor-Survey-Results.pdf#page=21">visitor survey</a> (Q12–13, winter 2023–24 and summer 2024) differ in timing, questions and scales. They cannot establish three-way balance or explain how bookings affect attitudes.</p><p>We count exact words in 205 comments from Appendix 3, ignoring case. Each comment counts once per topic and may cover several. Examples are paraphrases without site or month identifiers.</p></div>
+</div></details>
+</div></div></section>
 <section id="publications" class="wrap part" aria-labelledby="pub-head">
 <h2 id="pub-head">Publications</h2>
 <div class="filters" role="group" aria-label="Publication type">
@@ -227,37 +262,31 @@
 <footer id="contact"><div class="wrap part">
 <h2>Contact</h2>
 <div class="foot">
-<p>For research collaborations, speaking invitations, or a copy of my CV, please get in touch.</p>
+<p>Email me about collaborations, talks, or my CV.</p>
 <div class="footlinks"><a href="mailto:gkt5146@psu.edu">gkt5146@psu.edu</a><a href="https://orcid.org/0009-0009-9745-5901" target="_blank" rel="noopener">ORCID 0009-0009-9745-5901</a></div>
 </div>
-<div class="base"><span>© Guoxiong Tan</span><button type="button" id="credits" aria-haspopup="dialog">Image credits</button><a href="#about">Back to top</a></div>
+<div class="base"><span>© Guoxiong Tan</span><a href="#about">Back to top</a></div>
 </div></footer>
-<dialog id="attribution" aria-labelledby="credit-title">
-<button type="button" class="dismiss" aria-label="Close credits"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
-<div class="prose"><h2 id="credit-title">Image credits</h2>
-<p>Guoxiong Tan photographed the thermal pool and the park in Bellefonte, Pennsylvania, and supplied the portrait.</p>
-<p>The city beach and glass brain are AI-generated illustrations. The beach does not depict the site of the interactive study.</p></div></dialog>
 <dialog id="detail" aria-labelledby="detail-title">
   <button type="button" class="dismiss" aria-label="Close research details"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
   <img class="art" alt=""><div class="prose"><h2 id="detail-title"></h2><div id="details"></div></div>
 </dialog>
 <template id="parks">
-<p>In 10 Pennsylvania state parks, we compared 2023 visitation estimates from Placer.ai with estimates from magnetic and infrared traffic counters. The two sources generally agreed on when parks were busy. They often disagreed on how many people visited.</p>
-<p>Consider a park where traffic counters cover only certain entrances. A mobile data provider may count visits across a different geographic boundary. For managers planning seasonal staffing, it matters which locations and trips each system captures.</p>
-<p>Our study recommends checking both sources at each park before reporting visitor totals. The range of differences across parks shows why a single conversion factor would be misleading.</p>
+<p>At 10 Pennsylvania state parks in 2023, Placer.ai and traffic counters generally agreed on when visits peaked. Their estimates of how many people visited often differed.</p>
+<p>The first step in comparing totals is to check which entrances and areas each source covers.</p>
 <a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.18666/JPRA-2026-13668">Read the state park study</a>
 </template>
 <template id="community">
-<p>In our Hong Kong study, residents’ posts often expressed discontent with both tourists and tourism development. Tourists’ posts tended to view development more favorably. What can we learn from these three perspectives together?</p>
-<p>My current project examines how residents and tourists share recreation space in communities near parks and forests. I lead this work with support from Penn State’s Center for Social Data Analytics.</p>
+<p>In Hong Kong, residents’ posts often expressed frustration with both tourists and tourism development. Tourists tended to view development more favorably.</p>
+<p>With support from Penn State’s Center for Social Data Analytics, I lead a study of how residents and visitors share recreation spaces near parks and forests.</p>
 <a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.tmp.2023.101211">Read the host–tourist interaction study</a>
 <a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.tourman.2026.105577">Read about triadic stakeholder relations</a>
-<a class="textlink" href="#study" id="try-in-detail">Explore the interactive study</a>
 </template>
 <template id="ai">
-<p>Which details of a person’s account survive when a model assigns a theme to their words? In work supported by the Rock Ethics Institute, I compare human and AI approaches to coding and interpreting qualitative material.</p>
-<p>In related work, my collaborators and I ask whose knowledge shapes the information a model produces, from the choice of training data to the decisions made by data annotators.</p>
-<a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.annals.2023.103723">Read the tourism AI article</a>
+<p>In <em>Annals of Tourism Research</em>, we proposed a way to fine-tune generative AI for tourism.</p>
+<p>With support from the Rock Ethics Institute, I study how researchers and AI models interpret the same interviews.</p>
+<p>My collaborators and I also examine who makes decisions about how AI training data are labeled.</p>
+<a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.annals.2023.103723">Read the tourism AI study</a>
 <a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.2139/ssrn.7701540">Read the data annotation preprint</a>
 </template>
 <dialog id="cite-modal" aria-labelledby="cite-heading"><button type="button" class="dismiss" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button><div class="prose"><h2 id="cite-heading">Citation</h2><textarea readonly aria-label="Select and copy this citation"></textarea></div></dialog>
