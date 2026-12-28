@@ -31,8 +31,17 @@ all('[data-story]').forEach(button=>button.addEventListener('click',()=>{
   one('#details').replaceChildren(one('#'+button.dataset.story).content.cloneNode(true));
   one('img.art').src=image.src;
   one('img.art').dataset.key=button.dataset.story;
-  const go=one('#try-in-detail');
-  if(go)go.addEventListener('click',()=>modal.close());
+  const go=modal.querySelector('[data-explorer-view]');
+  if(go)go.addEventListener('click',e=>{
+    const view=document.getElementById(go.dataset.explorerView);
+    if (!view) { modal.close(); return; }
+    e.preventDefault();
+    modal.close();
+    view.click();
+    if(location.hash!==go.hash) location.hash=go.hash;
+    else one('#explorer').scrollIntoView({block:'start'});
+    view.focus({preventScroll:true});
+  });
   modal.showModal();
   modal.scrollTop=0;
 }));

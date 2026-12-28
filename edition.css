@@ -40,6 +40,13 @@ h1 em{font:italic .89em Reading,Georgia,serif;color:#245375;letter-spacing:-.05e
 .areas{gap:clamp(24px,2.7vw,40px)}
 .story-title,.paper h3,.prose h2{font:400 clamp(23px,1.95vw,29px)/1.13 Reading,Georgia,serif;letter-spacing:-.024em;margin:20px 0 8px}
 .areas p{font-size:16px;line-height:1.53}
+.areas .story-title,.prose #detail-title{text-wrap:balance}
+@supports (grid-template-rows:subgrid){
+  @media(min-width:761px){
+    .areas{row-gap:0}
+    .areas article{display:grid;grid-row:span 3;grid-template-rows:subgrid;min-width:0;justify-items:start}
+  }
+}
 .more,.textlink,.tools>*,.filters button{font-size:15px;font-weight:500}
 .filters button{border-width:2px}
 .paper{grid-template-columns:12% 1fr}.paper h3{font-size:clamp(23px,2vw,28px);margin-top:0}
