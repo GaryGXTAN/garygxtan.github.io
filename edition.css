@@ -26,7 +26,7 @@ nav a:after{height:1px}
 .bio{grid-template-columns:minmax(0,1fr);position:relative;padding-block:0 clamp(32px,3vw,46px)}
 .intro{max-width:100%;padding:0;text-align:left}
 h1{font-size:clamp(58px,min(5.2vw,9.1svh),80px);line-height:1.05;font-weight:400;padding-top:0;letter-spacing:-.039em}
-h1 em{font:italic .89em Reading,Georgia,serif;color:#245375;letter-spacing:-.05em}
+h1 em{font:italic .89em Reading,Georgia,serif;color:inherit;letter-spacing:-.05em}
 .affiliation{font:500 clamp(17px,min(1.43vw,2.4svh),21px)/1.4 DM,Arial,sans-serif;margin-top:8px;color:#285370}
 .introtext{font:400 clamp(22px,min(1.96vw,3.4svh),29px)/1.32 Reading,Georgia,serif;letter-spacing:-.018em;margin-top:var(--intro-gap);max-width:100%;padding-right:0;text-wrap:balance;color:var(--forest)}
 .methods-intro{font-size:clamp(15px,min(1.16vw,2.1svh),17px);line-height:1.6;max-width:100%;margin-top:13px;color:#354957;text-wrap:balance}
